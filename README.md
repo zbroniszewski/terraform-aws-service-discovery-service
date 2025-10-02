@@ -1,4 +1,4 @@
-# terraform-aws-service-discovery-service [![Latest Release](https://img.shields.io/github/v/release/QIMA-Marketing/terraform-aws-service-discovery-service.svg)](https://github.com/QIMA-Marketing/terraform-aws-service-discovery-service/releases/latest)
+# terraform-aws-service-discovery-service
 
 ## Requirements
 
